@@ -55,11 +55,11 @@ export const siteCopy = {
   // Bank transfer details for the manual-pay flow. Owner to replace before
   // launch — these are public-safe but should match the live account.
   bankTransfer: {
-    bankName: "GTBank",
-    accountName: "Camob Residence",
-    accountNumber: "0123456789",
+    bankName: "Access Bank",
+    accountName: "Annette Ngozi Obiagbaoso",
+    accountNumber: "0711805080",
     instructions:
-      "Send the exact total above. Use the booking reference as the transfer narration — we match it the moment the credit lands."
+      "Send the exact total above. No more, no less. Use the booking reference as the transfer narration — we match it the moment the credit lands."
   },
   // Moderate cancellation policy. Brackets are evaluated against hours until
   // check-in at the moment the guest cancels. Refunds apply to the nightly
