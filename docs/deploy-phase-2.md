@@ -56,8 +56,8 @@ Open `lib/data/camob.ts` and replace the placeholder under `siteCopy.bankTransfe
 
 ```ts
 bankTransfer: {
-  bankName: "GTBank",                  // your bank
-  accountName: "Camob Residence",      // exact name on the account
+  bankName: "Bank",                  // your bank
+  accountName: "Name",      // exact name on the account
   accountNumber: "0123456789",         // <— REPLACE
   instructions: "..."                  // copy shown to guests
 }
